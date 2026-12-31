@@ -2,7 +2,7 @@
   "version": 1,
   "source": {
     "mealId": "6adf49c39b2a6758167aa0c6",
-    "apiBase": "https://bbc-p.up.railway.app",
+    "apiBase": "https://qbe-production.up.railway.app",
     "configUrl": "meal-config.json"
   },
   "categories": {
